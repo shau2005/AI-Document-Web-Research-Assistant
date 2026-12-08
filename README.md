@@ -183,20 +183,4 @@ Example stream (JSON lines):
    - LangGraph Postgres checkpointer (async) stores per-thread chat histories
    - Thread deletion cleans up checkpointer state and related vector chunks
 
-## 🖼️ Screenshots
-
-### Unauthenticated Home Page
-![home](./screenshots/home.png)
-
-### Authenticated Home Page
-![home-authenticated](./screenshots/home-authenticated.png)
-
-## 📝 License
-
-Licensed under the [MIT License](./LICENSE).
-
-## 🤝 Contributing
-
-Contributions are welcome! Please open an issue or submit a PR.
-
 
